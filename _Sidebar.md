@@ -2,7 +2,7 @@
 
 **[Tools & Resources](https://github.com/KryziK/sun-haven-modding/wiki/Modding-Tools-and-Resources)**
 
-**[Community Mods](https://github.com/KryziK/sun-haven-modding/wiki/Community-Mods)**
+**[Community Mods Showcase](https://github.com/KryziK/sun-haven-modding/wiki/Community-Mods)**
 
 **[Using Mods](https://github.com/KryziK/sun-haven-modding/wiki/Using-Mods)**
 1. [Installing BepInEx](https://github.com/KryziK/sun-haven-modding/wiki/Installing-BepInEx)
