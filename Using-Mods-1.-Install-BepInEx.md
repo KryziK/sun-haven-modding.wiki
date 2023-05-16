@@ -1,1 +1,0 @@
-https://docs.bepinex.dev/articles/user_guide/installation/index.html
