@@ -39,6 +39,3 @@ After you have downloaded the correct version, extract the contents of the zip a
 * [Official BepInEx Documentation](https://docs.bepinex.dev/articles/user_guide/installation/index.html)
 * [Run Native Unix Games Through Steam](https://docs.bepinex.dev/articles/advanced/steam_interop.html)
 * [Devopsdinosaur's BepInEx Troubleshooting Guide](https://forums.nexusmods.com/index.php?/topic/12717399-installing-troubleshooting-bepinex-for-sun-haven/)
-# Other
-
-BepInEx can be automatically installed via the XYZ mod manager TBD...
