@@ -19,7 +19,7 @@ After you have downloaded the correct version, extract the contents of the zip a
 
 ## 3. Do a first run to generate configuration files.
 ### Windows
-Simply run the game executable. This should generate BepInEx configuration file into BepInEx/config folder and an initial log file BepInEx/LogOutput.txt.
+1. Simply run the game executable. This should generate BepInEx configuration file into BepInEx/config folder and an initial log file BepInEx/LogOutput.txt.
 
 #### Linux/MacOS:
 1. First, [Configure Steam to run BepInEx](https://docs.bepinex.dev/articles/advanced/steam_interop.html).
@@ -30,6 +30,10 @@ Simply run the game executable. This should generate BepInEx configuration file 
 4. Finally, open the terminal in the game folder and make the run_bepinex.sh script executable: `chmod u+x run_bepinex.sh`
 5. You can now run BepInEx by executing the run script: `./run_bepinex.sh`
 6. This should generate BepInEx configuration file into BepInEx/config folder and an initial log file BepInEx/LogOutput.txt.
+
+## 4. Install desired mods.
+1. Exit the game after the first run.
+2. Download your desired mods, and extract their folder or DLL into the `BepInEx/plugins` folder that was created in step #3.
 
 ## Resources
 * [Official BepInEx Documentation](https://docs.bepinex.dev/articles/user_guide/installation/index.html)
