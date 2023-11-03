@@ -36,7 +36,7 @@ On Windows, your Sun Haven folder should look like this:
 6. This should generate BepInEx configuration file into `BepInEx/config` folder and an initial log file `BepInEx/LogOutput.txt`.
 
 ## 4. Install desired mods.
-1. Exit the game after the first run.
+1. If you did step #3, exit the game after the first run.
 2. Download your desired mods, and extract their folder or DLL into `BepInEx/plugins`.
 
 On Windows, here's a sample of what the Custom Textures mod might look like once installed properly.
