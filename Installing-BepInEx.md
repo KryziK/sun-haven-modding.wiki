@@ -15,10 +15,14 @@ After you have downloaded the correct version, extract the contents of the zip a
 |Linux|Where the executable `<Game>.x86` or `<Game>.x86_64` is located.|
 |MacOS|Where the game `<Game>.app` is located.|
 
+On Windows, your Sun Haven folder should look like this:
+
+![image](https://github.com/KryziK/sun-haven-modding/assets/82416255/2c578f57-b295-4ca9-a2e1-7054959b667c)
+
 **Note:** If you play Sun Haven on Steam, you can right click it in your Steam Library, "Manage" > "Browse local files".
 
 ## 3. Do a first run to generate configuration files.
-### Windows
+#### Windows
 1. Simply run the game executable. This should generate BepInEx configuration file into `BepInEx/config` folder and an initial log file BepInEx/LogOutput.txt.
 
 #### Linux/MacOS:
@@ -34,6 +38,16 @@ After you have downloaded the correct version, extract the contents of the zip a
 ## 4. Install desired mods.
 1. Exit the game after the first run.
 2. Download your desired mods, and extract their folder or DLL into `BepInEx/plugins`.
+
+On Windows, here's a sample of what the Custom Textures mod might look like once installed properly.
+
+Note that, on Windows, you can either have texture replacement files loose within the CustomTextures folder, or you can organize them into sub-folders. **Note:** Just make sure you don't have two texture files with the same name (meaning they would replace the same texture) or else they may conflict!
+
+#### Good:
+![image](https://github.com/KryziK/sun-haven-modding/assets/82416255/b04a0c03-5645-4de7-a0bc-53da2c67c8ab)
+
+#### Bad:
+![image](https://github.com/KryziK/sun-haven-modding/assets/82416255/3b67d5b6-bdf5-4928-8e95-50d16c6ef6a2)
 
 ## Resources
 * [Official BepInEx Documentation](https://docs.bepinex.dev/articles/user_guide/installation/index.html)
