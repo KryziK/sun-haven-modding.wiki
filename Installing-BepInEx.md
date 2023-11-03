@@ -52,4 +52,5 @@ Note that, on Windows, you can either have texture replacement files loose withi
 ## Resources
 * [Official BepInEx Documentation](https://docs.bepinex.dev/articles/user_guide/installation/index.html)
 * [Run Native Unix Games Through Steam](https://docs.bepinex.dev/articles/advanced/steam_interop.html)
+* [Running under Proton/Wine (Linux/Mac/SteamOS/etc.)](https://docs.bepinex.dev/articles/advanced/proton_wine.html)
 * [Devopsdinosaur's BepInEx Troubleshooting Guide](https://forums.nexusmods.com/index.php?/topic/12717399-installing-troubleshooting-bepinex-for-sun-haven/)
