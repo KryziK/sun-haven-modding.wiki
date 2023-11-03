@@ -21,7 +21,7 @@ On Windows, your Sun Haven folder should look like this:
 
 **Note:** If you play Sun Haven on Steam, you can right click it in your Steam Library, "Manage" > "Browse local files".
 
-## 3. Do a first run to generate configuration files.
+## 3. (Optional) Do a first run to generate configuration files.
 #### Windows
 1. Simply run the game executable. This should generate BepInEx configuration file into `BepInEx/config` folder and an initial log file BepInEx/LogOutput.txt.
 
