@@ -2,10 +2,10 @@
 BepInEx can be installed manually by performing the following steps:
 
 ## 1. Download the correct version of BepInEx.
-* At the time of writing, the ideal version of BepInEx is [5.4.21](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.21).
+* At the time of writing, the ideal version of BepInEx is [5.4.22](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.22).
 * Pick a version depending on your OS:
-  * Windows (x64): [BepInEx_x64_5.4.21.0.zip](https://github.com/BepInEx/BepInEx/releases/download/v5.4.21/BepInEx_x64_5.4.21.0.zip)
-  * Linux/MacOS: [BepInEx_unix_5.4.21.0.zip](https://github.com/BepInEx/BepInEx/releases/download/v5.4.21/BepInEx_unix_5.4.21.0.zip)
+  * Windows (x64): [BepInEx_x64_5.4.21.0.zip](https://github.com/BepInEx/BepInEx/releases/download/v5.4.22/BepInEx_x64_5.4.22.0.zip)
+  * Linux/MacOS: [BepInEx_unix_5.4.21.0.zip](https://github.com/BepInEx/BepInEx/releases/download/v5.4.22/BepInEx_unix_5.4.22.0.zip)
 
 ## 2. Extract the contents into the game root folder.
 After you have downloaded the correct version, extract the contents of the zip archive into the game folder (the folder that Sun Haven is installed in).
