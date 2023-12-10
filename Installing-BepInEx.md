@@ -50,7 +50,9 @@ Note that, on Windows, you can either have texture replacement files loose withi
 ![image](https://github.com/KryziK/sun-haven-modding/assets/82416255/3b67d5b6-bdf5-4928-8e95-50d16c6ef6a2)
 
 ## Mac
-Mac-specific instructions, provided by Morthy, can be found here: https://docs.google.com/document/d/e/2PACX-1vS35RZEE9GSYzgCeNnZ1MhqS9wN_-LXwMBF48LIDQtjWl_aNC3y5qKa9UtjXwnlQDjSonvndUeXPp65/pub
+Mac-specific instructions, provided by Morthy, can be found here:
+
+https://docs.google.com/document/d/e/2PACX-1vS35RZEE9GSYzgCeNnZ1MhqS9wN_-LXwMBF48LIDQtjWl_aNC3y5qKa9UtjXwnlQDjSonvndUeXPp65/pub
 
 ## Resources
 * [Official BepInEx Documentation](https://docs.bepinex.dev/articles/user_guide/installation/index.html)
